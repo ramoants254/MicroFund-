@@ -1,0 +1,44 @@
+[
+  {
+    "model": "loans.loanproduct",
+    "pk": 1,
+    "fields": {
+      "name": "Salary Advance Loan",
+      "min_amount": "1000.00",
+      "max_amount": "50000.00",
+      "interest_rate": "15.00",
+      "max_term_months": 3,
+      "processing_fee_pct": "1.00",
+      "is_active": true,
+      "created_at": "2026-06-27T00:00:00Z"
+    }
+  },
+  {
+    "model": "loans.loanproduct",
+    "pk": 2,
+    "fields": {
+      "name": "Chama Business Expansion Loan",
+      "min_amount": "10000.00",
+      "max_amount": "150000.00",
+      "interest_rate": "12.00",
+      "max_term_months": 6,
+      "processing_fee_pct": "1.50",
+      "is_active": true,
+      "created_at": "2026-06-27T00:00:00Z"
+    }
+  },
+  {
+    "model": "loans.loanproduct",
+    "pk": 3,
+    "fields": {
+      "name": "Small Business Enterprise Loan",
+      "min_amount": "50000.00",
+      "max_amount": "500000.00",
+      "interest_rate": "10.00",
+      "max_term_months": 12,
+      "processing_fee_pct": "2.00",
+      "is_active": true,
+      "created_at": "2026-06-27T00:00:00Z"
+    }
+  }
+]
