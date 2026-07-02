@@ -10,6 +10,8 @@ htmlcov/
 venv/
 env/
 .env
+backend/static/
+backend/media/
 
 # Frontend - Next.js
 frontend/node_modules/
